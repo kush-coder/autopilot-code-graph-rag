@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 AS uv
 
 # The crate the project depends on, cgr-graph-rs, is built from rust/ during
 # uv sync. Debian's cargo trails its locked dependencies (trixie ships rustc
